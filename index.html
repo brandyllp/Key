@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Mi Key ❤️</title>
+    <style>
+        /* Fuentes y Estilos Generales */
+        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@300;400;600&display=swap');
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #ffe3e3 0%, #fbc2eb 100%);
+            font-family: 'Montserrat', sans-serif;
+            color: #4a4a4a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* Animación de Corazones de Fondo */
+        .hearts {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 1;
+            pointer-events: none;
+        }
+
+        .heart {
+            position: absolute;
+            display: block;
+            list-style: none;
+            width: 20px;
+            height: 20px;
+            background: rgba(255, 75, 110, 0.3);
+            animation: animate 20s linear infinite;
+            bottom: -150px;
+            background-color: #ff4b6e;
+            clip-path: path('M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z');
+        }
+
+        @keyframes animate {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-1000px) rotate(720deg); opacity: 0; }
+        }
+
+        /* Contenedor Principal de la Carta */
+        .container {
+            max-width: 600px;
+            width: 90%;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            z-index: 2;
+            margin: 20px auto;
+            border: 2px solid rgba(255, 255, 255, 0.5);
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: #d63031;
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+        }
+
+        h3 {
+            font-family: 'Dancing Script', cursive;
+            color: #ff4b6e;
+            font-size: 2.2rem;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        /* Contenedor del Video de YouTube (Adaptable y responsivo) */
+        .video-container {
+            position: relative;
+            padding-bottom: 56.25%; /* Relación de aspecto 16:9 */
+            height: 0;
+            overflow: hidden;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            margin: 25px 0;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        p {
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: #4a4a4a;
+            text-align: justify;
+            margin-bottom: 20px;
+        }
+
+        p strong {
+            color: #d63031;
+            font-weight: 600;
+        }
+
+        .highlight {
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: #ff4b6e;
+            text-align: center;
+            font-style: italic;
+            margin-top: 25px;
+        }
+
+        .footer-love {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.5rem;
+            color: #d63031;
+            margin-top: 30px;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Corazones animados en el fondo -->
+    <div class="hearts">
+        <div class="heart" style="left: 10%; width: 30px; height: 30px; animation-delay: 0s; animation-duration: 15s;"></div>
+        <div class="heart" style="left: 20%; width: 20px; height: 20px; animation-delay: 2s; animation-duration: 12s;"></div>
+        <div class="heart" style="left: 35%; width: 25px; height: 25px; animation-delay: 4s; animation-duration: 18s;"></div>
+        <div class="heart" style="left: 50%; width: 40px; height: 40px; animation-delay: 0s; animation-duration: 22s;"></div>
+        <div class="heart" style="left: 65%; width: 20px; height: 20px; animation-delay: 6s; animation-duration: 14s;"></div>
+        <div class="heart" style="left: 80%; width: 35px; height: 35px; animation-delay: 3s; animation-duration: 16s;"></div>
+        <div class="heart" style="left: 90%; width: 25px; height: 25px; animation-delay: 8s; animation-duration: 11s;"></div>
+    </div>
+
+    <!-- Contenido Principal -->
+    <div class="container">
+        <h1>Para mi Key...</h1>
+        
+        <p>Primero, quiero que veas y escuches con mucha atención lo que el Brandy del pasado preparó para ti con tanto amor. Dale play aquí abajo: </p>
+
+        <!-- REPRODUCTOR DE VIDEO (CAMBIA EL ENLACE AQUÍ) -->
+        <div class="video-container">
+            <!-- REEMPLAZA EL ID DEL VIDEO (el código después de v=) EN EL ENLACE DE ABAJO -->
+            <iframe src="https://www.youtube.com/embed/sWj94jvPj-U?si=T_OLQj05ZiYq0YJj" allowfullscreen></iframe>
+        </div>
+
+        <hr style="border: 0; height: 1px; background: linear-gradient(to right, rgba(0,0,0,0), rgba(214,48,49,0.3), rgba(0,0,0,0)); margin: 30px 0;">
+
+        <h3>El inicio de nuestro "Para Siempre" ❤️</h3>
+        
+        <p>Si ya terminaste de ver el video, probablemente me estés mirando justo ahora al otro lado de la mesa. Tal como te dije ahí, eres el <strong>arcoíris que llegó después de cualquier tormenta</strong>, la paz que no encuentro en ningún otro lugar y la única mujer con la que puedo visualizar absolutamente todo mi futuro.</p>
+        
+        <p>Gracias por cada mensaje, por cada llamada, por hacerme el hombre más feliz con solo un <em>"hola, amor"</em> y por dejarme ver esa hermosa sonrisa que prometo cuidar todos los días de mi vida. No me importa que me llamen loco, te amo con cada fibra de mi ser.</p>
+        
+        <p>Sé que te mereces el universo entero, y aunque esto sea solo un pedacito, prometo esforzarme cada día por ser el hombre que te haga la mujer más feliz del mundo. </p>
+        
+        <p class="highlight">Ya escuchaste al Brandy del video... ahora es el turno del Brandy que tienes enfrente. Levanta la mirada, mi amor, que tengo una pregunta muy importante que hacerte...</p>
+
+        <div class="footer-love">¡Te amo 3 millones!</div>
+    </div>
+
+</body>
+</html>
